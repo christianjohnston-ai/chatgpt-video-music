@@ -17,64 +17,74 @@ desktop app.
 3. Copy the text in this box (the copy icon is at its top right), paste it in and send.
 
 ```text
-Score the video I attached. Act as
-its music editor and sound mixer.
-Make original instrumental music
-with Sound, then give me the
-finished video.
+Score the video I attached.
+Act as its music editor and
+sound mixer. Make original
+instrumental music with Sound,
+then give me the finished
+video.
 
-If I also attached a song I like,
-reverse engineer it first: speed,
-instruments, how it builds, where
-it stops, and why that works. Use
-those ideas to design a new piece.
-Never copy its melody and never
-use the recording itself.
+If I also attached a song I
+like, reverse engineer it
+first: speed, instruments, how
+it builds, where it stops, and
+why that works. Use those
+ideas to design a new piece.
+Never copy its melody and
+never use the recording
+itself.
 
-1. Watch and listen to the whole
-video first. List what a viewer
-should feel at each moment, with
-timestamps. Pick the one moment
-that matters most.
+1. Watch and listen to the
+whole video first. List what a
+viewer should feel at each
+moment, with timestamps. Pick
+the one moment that matters
+most.
 
-2. Decide where music plays and
-where it stops. My best line or
-punchline gets silence or a lot
-of room. Tell me the plan in a
-short table, then keep going.
+2. Decide where music plays
+and where it stops. My best
+line or punchline gets silence
+or a lot of room. Tell me the
+plan in a short table, then
+keep going.
 
 3. Make two clearly different
-musical ideas. Describe the pulse,
-the instruments and what changes
-when. No artist names. No cheerful
-ad music, no bouncy plucks and no
-tidy logo ending unless the video
+musical ideas. Describe the
+pulse, the instruments and
+what changes when. No artist
+names. No cheerful ad music,
+no bouncy plucks and no tidy
+logo ending unless the video
 earns it.
 
-4. Test both against the same line.
-Keep the better one. Find the real
-hits in the recording and line
-them up with my words and cuts.
-Do not trust the timestamps you
-asked for.
+4. Test both against the same
+line. Keep the better one.
+Find the real hits in the
+recording and line them up
+with my words and cuts. Do not
+trust the timestamps you asked
+for.
 
-5. Do not change my voice, my sound
-effects, the picture or the
-length. Music can play under my
-voice, easy to hear, but every
-word must stay clear.
-If my video already has music in
-it, tell me before you add more.
+5. Do not change my voice, my
+sound effects, the picture or
+the length. Music can play
+under my voice, easy to hear,
+but every word must stay
+clear. If my video already has
+music in it, tell me before
+you add more.
 
-6. Listen to the finished mix from
-start to end. Fix anything corny,
-late, buried or covering a word.
+6. Listen to the finished mix
+from start to end. Fix
+anything corny, late, buried
+or covering a word.
 
-Give me the finished video, the
-music alone as a WAV, and three
-lines on what you chose and why.
-If you could not hear, make or
-check something, say so.
+Give me the finished video,
+the music alone as a WAV, and
+three lines on what you chose
+and why. If you could not
+hear, make or check something,
+say so.
 ```
 
 Then talk to it like an editor: "the ending is corny", "stop the music before the last line", "I can't hear the drums".
