@@ -1,0 +1,4 @@
+interface:
+  display_name: "Score to Picture"
+  short_description: "Shape music around dialogue, reveals and silence"
+  default_prompt: "Use $score-to-picture to score this cut, protect my voice and effects, and let me compare the music against the original performance."
